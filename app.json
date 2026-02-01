@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "HealthCare",
+    "name": "PillPal",
     "slug": "HealthCare",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,10 +20,16 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.kanishjebamathewm.HealthCare"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "57c9ee79-628d-44a4-bca0-fd6147e71988"
+      }
     }
   }
 }
